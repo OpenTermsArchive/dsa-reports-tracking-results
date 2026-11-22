@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-d7313564-e82b-4cf3-a172-8172723679c0",
+  "runId": "ota-run-f69cc647-3523-4e2a-874b-e5933f8cdae5",
   "collectionId": "dsa-reports",
   "schedule": "0 4 * * 0",
   "lastRun": {
-    "startDate": "2026-11-15T04:00:00.825Z",
-    "endDate": "2026-11-15T04:06:35.409Z",
+    "startDate": "2026-11-22T04:00:01.378Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "4706478b9c9b9e1a32bc526679ede3df9e0d8ef3",
@@ -14,11 +14,11 @@
     "terms": 85
   },
   "tracked": {
-    "ok": 82,
-    "failed": 3
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 85,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
