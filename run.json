@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-f69cc647-3523-4e2a-874b-e5933f8cdae5",
+  "runId": "ota-run-077c9f2d-e685-4a6e-bafc-91374b4c04e0",
   "collectionId": "dsa-reports",
   "schedule": "0 4 * * 0",
   "lastRun": {
-    "startDate": "2026-11-22T04:00:01.378Z",
-    "endDate": "2026-11-22T04:10:21.932Z",
+    "startDate": "2026-11-29T04:00:01.304Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "4706478b9c9b9e1a32bc526679ede3df9e0d8ef3",
@@ -14,28 +14,15 @@
     "terms": 85
   },
   "tracked": {
-    "ok": 79,
-    "failed": 6
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 85,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Wikipedia",
-        "termsType": "Systemic Risks — 2023"
-      },
-      {
-        "serviceId": "Wikipedia",
-        "termsType": "Systemic Risks — 2025"
-      },
-      {
-        "serviceId": "X",
-        "termsType": "Reports List"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
