@@ -4,9 +4,9 @@
   "schedule": "0 4 * * 0",
   "lastRun": {
     "startDate": "2026-11-29T04:00:01.304Z",
-    "endDate": null,
+    "endDate": "2026-11-29T04:09:07.728Z",
     "engineVersion": "17.0.1",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "4706478b9c9b9e1a32bc526679ede3df9e0d8ef3",
@@ -14,17 +14,36 @@
     "terms": 85
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 80,
+    "failed": 5
   },
   "coverage": {
-    "processed": 0,
+    "processed": 85,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Bing",
+        "termsType": "Reports List"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Wikipedia",
+        "termsType": "Systemic Risks — 2023"
+      },
+      {
+        "serviceId": "Wikipedia",
+        "termsType": "Systemic Risks — 2025"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "X",
+        "termsType": "Reports List"
+      }
+    ]
   },
   "transientErrors": 0
 }
