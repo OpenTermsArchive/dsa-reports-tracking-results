@@ -1,16 +1,19 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-10-25T04:00:41.937Z",
+    "date": "2026-11-29T04:09:04.514Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
         "id": "en-us-DigitalSafety-transparency-reports-jurisdictional-reports",
         "fetch": "https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports",
         "select": "main",
-        "mimeType": "text/html",
-        "snapshotId": "3da2ec9d4ef4c57fdb209ea3472baeb502e69508"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports'"
     ]
   }
 }
