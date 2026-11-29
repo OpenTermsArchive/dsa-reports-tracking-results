@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-22T04:08:08.364Z",
+    "date": "2026-11-29T04:09:07.609Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -10,12 +10,12 @@
         "select": "#main",
         "remove": "[aria-labelledby^=\"notice-floating\"]",
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "ce398229a262b258611416d926999b6e5e01c6ae"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"#main\" has no match in the web page at 'https://transparency.x.com/en/reports/dsa-risk-assessment-report'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://transparency.x.com/en/reports/dsa-risk-assessment-report'"
     ]
   }
 }
