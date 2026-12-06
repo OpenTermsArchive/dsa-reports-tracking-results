@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-29T04:09:04.514Z",
+    "date": "2026-12-06T04:07:37.358Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -13,7 +13,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports'"
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports'"
     ]
   }
 }
