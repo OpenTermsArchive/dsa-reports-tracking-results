@@ -1,19 +1,21 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T04:07:37.358Z",
+    "date": "2026-12-13T04:10:46.347Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
         "id": "en-us-DigitalSafety-transparency-reports-jurisdictional-reports",
         "fetch": "https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports",
         "select": "main",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "bdbdc970dd6409a7a99de5ec8160e0d8e95c4554"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-us/DigitalSafety/transparency-reports/jurisdictional-reports'"
+      ]
+    }
   }
 }
