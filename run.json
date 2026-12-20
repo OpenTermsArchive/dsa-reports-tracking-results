@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-2ccc5035-d6f6-4c30-9356-dc46a4b548d9",
+  "runId": "ota-run-5d37bb3f-bec6-4139-86d5-11be0e990203",
   "collectionId": "dsa-reports",
   "schedule": "0 4 * * 0",
   "lastRun": {
-    "startDate": "2026-12-13T04:00:01.206Z",
-    "endDate": "2026-12-13T04:10:49.259Z",
+    "startDate": "2026-12-20T04:00:01.404Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "4706478b9c9b9e1a32bc526679ede3df9e0d8ef3",
@@ -14,22 +14,17 @@
     "terms": 85
   },
   "tracked": {
-    "ok": 81,
-    "failed": 4
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 85,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Reports List"
-      }
-    ],
+    "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
